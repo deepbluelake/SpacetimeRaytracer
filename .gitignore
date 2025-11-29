@@ -1,0 +1,9 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (future use)
+node_modules/
+
+# VS Code settings
+.vscode/
